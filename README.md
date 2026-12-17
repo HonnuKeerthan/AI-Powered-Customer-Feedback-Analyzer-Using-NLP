@@ -25,3 +25,6 @@ Test: `python tests/test_app.py`
 
 ## Limits
 No admin login; run locally only. Bootstrap and Chart.js load from a CDN, so the UI needs internet.
+
+## project demo
+https://www.youtube.com/watch?v=Lp54hZrbYls
