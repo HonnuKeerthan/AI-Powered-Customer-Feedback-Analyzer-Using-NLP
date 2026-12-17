@@ -1,0 +1,6 @@
+body{background:#f3f5f9;color:#1b2333}
+nav{position:fixed;inset:0 auto 0 0;width:230px;background:#17213a;padding:24px 14px;display:flex;flex-direction:column;gap:6px;color:#fff}
+nav b{margin-bottom:20px}nav a{color:#c5cde0;text-decoration:none;padding:9px 12px;border-radius:8px}nav a.on,nav a:hover{background:#2c3b66;color:#fff}
+main{margin-left:230px;padding:32px}.panel{background:#fff;border:1px solid #e1e6ef;border-radius:12px;padding:20px;height:100%}.panel h2{font-size:1rem}
+.big{font-size:1.6rem;font-weight:700}.Positive{color:#157347}.Negative{color:#c02b37}.Neutral{color:#a86200}
+@media(max-width:800px){nav{position:static;width:auto;flex-direction:row;flex-wrap:wrap}nav b{width:100%;margin:0}main{margin:0;padding:16px}}

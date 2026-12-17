@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block body %}<div class="panel mb-3"><label for="text" class="form-label">Customer review</label>
+<textarea id="text" class="form-control mb-2" rows="4" maxlength="2000" placeholder="The food was tasty, but the quantity was very less for the price."></textarea>
+<button id="go" class="btn btn-primary">Analyze</button></div><div id="result"></div>
+<div class="panel"><h2>Analyze a CSV</h2><p>Up to 50 rows, with a column named review.</p><input id="file" type="file" accept=".csv" class="form-control mb-2">
+<button id="up" class="btn btn-outline-primary">Upload and analyze</button> <span id="upmsg"></span></div>{% endblock %}

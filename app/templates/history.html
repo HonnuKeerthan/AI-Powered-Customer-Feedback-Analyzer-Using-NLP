@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block body %}<div class="panel"><form id="filters" class="row g-2 mb-3">
+<div class="col-md-3"><input name="q" class="form-control" placeholder="Search reviews"></div>
+<div class="col-md-2"><select name="sentiment" class="form-select"><option value="">All sentiments</option><option>Positive</option><option>Negative</option><option>Neutral</option></select></div>
+<div class="col-md-2"><select name="theme" class="form-select"><option value="">All themes</option>{% for t in ['Price','Product Quality','Quantity','Customer Service','Delivery','Packaging','Staff Behaviour','Overall Experience'] %}<option>{{t}}</option>{% endfor %}</select></div>
+<div class="col-md-2"><input name="date" type="date" class="form-control"></div>
+<div class="col-md-2"><select name="sort" class="form-select"><option value="">Newest first</option><option value="desc">Highest score</option><option value="asc">Lowest score</option></select></div>
+<div class="col-md-1"><a id="export" class="btn btn-outline-primary w-100" title="Export CSV" href="/api/export"><i class="bi bi-download"></i></a></div></form>
+<div class="table-responsive"><table class="table align-middle"><thead><tr><th>ID</th><th>Review</th><th>Sentiment</th><th>Score</th><th>Theme</th><th>Date and time</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+<div id="pager" class="d-flex gap-2 align-items-center"></div></div><div id="result" class="mt-3"></div>{% endblock %}
